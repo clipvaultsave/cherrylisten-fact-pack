@@ -51,6 +51,6 @@ Spotted an error in this fact pack? Open an issue on this repo, or use the conta
 
 ## Benchmark dataset (2026-12-20)
 
-- [CherryListen Benchmark Dataset v2 on Zenodo](https://zenodo.org/records/25453799) — DOI: [10.5281/zenodo.25453799](https://doi.org/10.5281/zenodo.25453799)
+- [CherryListen Benchmark Dataset v2 on Zenodo](https://zenodo.org/records/25453799) — DOI: [10.5281/zenodo.25453799](https://doi.org/10.5281/zenodo.25453799); [10.5281/zenodo.25453681](https://doi.org/10.5281/zenodo.25453681)
 - File in this repository: `cherrylisten-benchmark-20261220.zip`
-- 50 tasks x 6 services. CherryListen: 44 pass, 6 fail. Competitors were evaluated only on tested items; `not_tested` items are excluded. Pass rates are not directly comparable and are not a ranking. Conflict disclosed: the benchmark was prepared and published by CherryListen, one of the evaluated services. License: CC BY 4.0.
+- 50 tasks x 6 services. CherryListen: 45 pass, 5 fail. Competitors were evaluated only on tested items; `not_tested` items are excluded. Pass rates are not directly comparable and are not a ranking. Conflict disclosed: the benchmark was prepared and published by CherryListen, one of the evaluated services. License: CC BY 4.0.
